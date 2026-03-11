@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internal CSS</title>
+    <style>
+        body {
+            background-color: brown;
+        }
+        header {
+            width: 80%;
+            margin: auto;
+            background-color: burlywood;
+            padding: 20px;
+            text-align: center;
+            color: brown;
+        }
+        nav {
+            background-color: maroon;
+            overflow: hidden;
+            width: 80%;
+            margin: auto;
+            padding: 0px 20px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+        nav a {
+            float: left;
+            color: blanchedalmond;
+            text-align: center;
+            padding: 15px 25px;
+            text-decoration: none;
+            border: solid thin brown;
+        }
+        nav a:hover {
+            background-color: blanchedalmond;
+            color: maroon;
+        }
+        main {
+            width: 80%;
+            margin: auto;
+            background-color: bisque;
+            padding: 20px;
+        }
+        section {
+            margin: 10px;
+        }
+        article {
+            margin: 10px;
+        }
+        details {
+            margin: 10px;
+        }
+        p {
+            text-align: justify;
+        }
+        footer {
+            width: 80%;
+            margin: auto;
+            background-color: burlywood;
+            padding: 10px 20px;
+            text-align: center;
+            color: maroon;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header><h1>Inclusion of CSS in HTML</h1></header>
+    <nav><a href="#">Home</a><a href="#">About Us</a>
+        <a href="#">Contact Us</a><a href="#">Login/SignUp</a></nav>
+    <main>
+        <section><h2>Introduction</h2>
+        <p>There are four ways to associate styles with the HTML document.
+            Most commonly used methods are Inline CSS and External CSS.</p></section>
+        <article><h2>Four ways to associate styles with the HTML</h2>
+            <ul><li>Internal/Embedded CSS</li><li>Inline CSS</li>
+            <li>External CSS</li><li>External CSS using CDN</li></ul></article>
+        <details><summary>Internal/Embedded CSS</summary>
+            <p>We can put the CSS rules into an HTML document using the &lt;style&gt; element.
+            This &lt;style&gt; element is placed inside the &lt;head&gt; ... &lt;/head&gt;
+            tags. Rules defined within the &lt;style&gt; element inside the &lt;head&gt;
+            element will only be applied to a single web document, but to all the elements,
+            and also to all the instances, that is, all the occurrences of the specified
+            element available in the specified web document.</p></details>
+    </main>
+    <footer><h3>Inclusion of CSS</h3>
+        <p>&copy; Copyright Protected 2025-2026</p></footer>
+</body>
+</html>
